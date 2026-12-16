@@ -8,7 +8,7 @@
   ('Salaire','Revenus provenant du travail et des activités professionnelles');
 
 
-  
+
    INSERT INTO transactions (amount, description, type, transaction_date,categorie_id) VALUES
 (150.00, 'Achats alimentaires', 'expense', '2026-10-02', 1),
 (50.00, 'Transport en taxi', 'expense', '2026-10-04', 2),
@@ -40,6 +40,17 @@
 (900.00, 'Travail freelance', 'income', '2026-12-13', 6),
 (75.00, 'Billets de bus', 'expense', '2026-12-14', 2),
 (230.00, 'Achat de cadeaux', 'expense', '2026-12-15', 5);
+SELECT COUNT(*) FROM transactions;
+
+SELECT * FROM transactions WHERE id = 15;
+UPDATE transactions
+SET amount = 150
+WHERE id = 15;
+
+
+SELECT * FROM transactions WHERE id = 3;
+DELETE FROM transactions WHERE id=3;
+
   
     
     
