@@ -26,3 +26,7 @@ SELECT SUM( case
  SUM( case 
              when type='expense' THEN  amount 
            ELSE 0 END ) AS solde_actuel FROM transactions ;
+
+
+SELECT COUNT(*) AS nb_transactions
+FROM transactions;    
