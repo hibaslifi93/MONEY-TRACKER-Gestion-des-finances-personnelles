@@ -29,4 +29,6 @@ SELECT SUM( case
 
 
 SELECT COUNT(*) AS nb_transactions
-FROM transactions;    
+FROM transactions; 
+SELECT AVG(amount) AS moyenne_dépense 
+ FROM transactions where type='expense' ;   

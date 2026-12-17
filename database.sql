@@ -14,7 +14,8 @@ CREATE TABLE transactions (
      transaction_date DATE NOT NULL,
     categorie_id INT,
     FOREIGN KEY (categorie_id) REFERENCES categories(id)
-    );
+    )
+    ;
     
 
     
