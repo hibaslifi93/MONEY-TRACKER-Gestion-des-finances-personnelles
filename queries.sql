@@ -32,3 +32,5 @@ SELECT COUNT(*) AS nb_transactions
 FROM transactions; 
 SELECT AVG(amount) AS moyenne_dépense 
  FROM transactions where type='expense' ;   
+
+ SELECT amount FROM transactions WHERE type='expense' ORDER BY amount DESC LIMIT 1;
