@@ -12,3 +12,17 @@ SELECT *FROM transactions ORDER BY  amount;
 SELECT *FROM transactions ORDER BY   amount DESC LIMIT 5;
 SELECT * FROM transaction ORDER BY id DESC LIMIT 5;
 
+
+SELECT SUM(amount) AS total_des_revenus
+FROM transactions
+WHERE type = 'income';
+SELECT SUM(amount) AS total_des_Dépenses
+FROM transactions
+WHERE type = 'expense';
+
+SELECT SUM( case 
+           when  type='income' THEN amount ELSE 0 END)
+           - 
+ SUM( case 
+             when type='expense' THEN  amount 
+           ELSE 0 END ) AS solde_actuel FROM transactions ;
