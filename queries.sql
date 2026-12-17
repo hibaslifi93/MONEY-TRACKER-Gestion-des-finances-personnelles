@@ -35,4 +35,5 @@ SELECT AVG(amount) AS moyenne_dépense
 
  SELECT amount FROM transactions WHERE type='expense' ORDER BY amount DESC LIMIT 1;
  SELECT amount FROM transactions WHERE type='expense' ORDER BY amount ASC LIMIT 1;
- SELECT SUM(amount)  AS total_revenu_mois FROM transactions WHERE type='expense' AND MONTH(transaction_date)=10 ;
+ SELECT SUM(amount)  AS total_depense_mois FROM transactions WHERE type='expense' AND MONTH(transaction_date)=10 ;
+ SELECT SUM(amount)  AS total_revenu_mois FROM transactions WHERE type='income' AND MONTH(transaction_date)=11 ;
